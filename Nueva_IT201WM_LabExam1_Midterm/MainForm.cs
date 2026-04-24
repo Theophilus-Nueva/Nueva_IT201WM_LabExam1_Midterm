@@ -16,5 +16,19 @@ namespace Nueva_IT201WM_LabExam1_Midterm
         {
             InitializeComponent();
         }
+
+        private void jeePOSIncToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            POS_Admin posAdmin = new POS_Admin();
+            posAdmin.MdiParent  = this;
+            posAdmin.Show();
+        }
+
+        private void jeePOSOrderingToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            OrderingPOS_Admin orderingPOS_Admin = new OrderingPOS_Admin();
+            orderingPOS_Admin.MdiParent = this;
+            orderingPOS_Admin.Show();
+        }
     }
 }

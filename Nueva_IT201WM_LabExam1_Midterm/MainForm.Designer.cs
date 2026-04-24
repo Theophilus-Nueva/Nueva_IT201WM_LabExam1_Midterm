@@ -32,30 +32,30 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.pOSCashierToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.pOSAdministratorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.userAccountToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.payrollToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.employeeInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.reportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.windowToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStrip1 = new System.Windows.Forms.ToolStrip();
             this.jeePOSIncToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.jeePOSOrderingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.simplePOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pOSAdministratorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.jeePOSIncToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.jeePOSOrderingToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.userAccountToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.userAccountPageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.payrollToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.payrollApplicationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.employeeInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.employeeRegistrationPageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.reportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.salesReportToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.productReportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.employeesReportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.payrolReportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.userReportsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.windowToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tileVerticalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tileHorizontalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.cascadeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStrip1 = new System.Windows.Forms.ToolStrip();
             this.toolStripComboBox1 = new System.Windows.Forms.ToolStripComboBox();
             this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
             this.toolStripButton2 = new System.Windows.Forms.ToolStripButton();
@@ -71,7 +71,6 @@
             // 
             // menuStrip1
             // 
-            this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.pOSCashierToolStripMenuItem,
@@ -83,7 +82,8 @@
             this.windowToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1002, 33);
+            this.menuStrip1.Padding = new System.Windows.Forms.Padding(4, 1, 0, 1);
+            this.menuStrip1.Size = new System.Drawing.Size(798, 24);
             this.menuStrip1.TabIndex = 1;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -95,8 +95,32 @@
             this.simplePOSToolStripMenuItem,
             this.logoutToolStripMenuItem});
             this.pOSCashierToolStripMenuItem.Name = "pOSCashierToolStripMenuItem";
-            this.pOSCashierToolStripMenuItem.Size = new System.Drawing.Size(124, 29);
+            this.pOSCashierToolStripMenuItem.Size = new System.Drawing.Size(83, 22);
             this.pOSCashierToolStripMenuItem.Text = "POS Cashier";
+            // 
+            // jeePOSIncToolStripMenuItem
+            // 
+            this.jeePOSIncToolStripMenuItem.Name = "jeePOSIncToolStripMenuItem";
+            this.jeePOSIncToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.jeePOSIncToolStripMenuItem.Text = "4Jee POS Inc.";
+            // 
+            // jeePOSOrderingToolStripMenuItem
+            // 
+            this.jeePOSOrderingToolStripMenuItem.Name = "jeePOSOrderingToolStripMenuItem";
+            this.jeePOSOrderingToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.jeePOSOrderingToolStripMenuItem.Text = "4Jee POS Ordering";
+            // 
+            // simplePOSToolStripMenuItem
+            // 
+            this.simplePOSToolStripMenuItem.Name = "simplePOSToolStripMenuItem";
+            this.simplePOSToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.simplePOSToolStripMenuItem.Text = "Simple POS";
+            // 
+            // logoutToolStripMenuItem
+            // 
+            this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
+            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.logoutToolStripMenuItem.Text = "Logout";
             // 
             // pOSAdministratorToolStripMenuItem
             // 
@@ -104,32 +128,64 @@
             this.jeePOSIncToolStripMenuItem1,
             this.jeePOSOrderingToolStripMenuItem1});
             this.pOSAdministratorToolStripMenuItem.Name = "pOSAdministratorToolStripMenuItem";
-            this.pOSAdministratorToolStripMenuItem.Size = new System.Drawing.Size(176, 29);
+            this.pOSAdministratorToolStripMenuItem.Size = new System.Drawing.Size(117, 22);
             this.pOSAdministratorToolStripMenuItem.Text = "POS Administrator";
+            // 
+            // jeePOSIncToolStripMenuItem1
+            // 
+            this.jeePOSIncToolStripMenuItem1.Name = "jeePOSIncToolStripMenuItem1";
+            this.jeePOSIncToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.jeePOSIncToolStripMenuItem1.Text = "4Jee POS Inc.";
+            this.jeePOSIncToolStripMenuItem1.Click += new System.EventHandler(this.jeePOSIncToolStripMenuItem1_Click);
+            // 
+            // jeePOSOrderingToolStripMenuItem1
+            // 
+            this.jeePOSOrderingToolStripMenuItem1.Name = "jeePOSOrderingToolStripMenuItem1";
+            this.jeePOSOrderingToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.jeePOSOrderingToolStripMenuItem1.Text = "4Jee POS Ordering";
+            this.jeePOSOrderingToolStripMenuItem1.Click += new System.EventHandler(this.jeePOSOrderingToolStripMenuItem1_Click);
             // 
             // userAccountToolStripMenuItem
             // 
             this.userAccountToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.userAccountPageToolStripMenuItem});
             this.userAccountToolStripMenuItem.Name = "userAccountToolStripMenuItem";
-            this.userAccountToolStripMenuItem.Size = new System.Drawing.Size(133, 29);
+            this.userAccountToolStripMenuItem.Size = new System.Drawing.Size(90, 22);
             this.userAccountToolStripMenuItem.Text = "User Account";
+            // 
+            // userAccountPageToolStripMenuItem
+            // 
+            this.userAccountPageToolStripMenuItem.Name = "userAccountPageToolStripMenuItem";
+            this.userAccountPageToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.userAccountPageToolStripMenuItem.Text = "User Account Page";
             // 
             // payrollToolStripMenuItem
             // 
             this.payrollToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.payrollApplicationToolStripMenuItem});
             this.payrollToolStripMenuItem.Name = "payrollToolStripMenuItem";
-            this.payrollToolStripMenuItem.Size = new System.Drawing.Size(80, 29);
+            this.payrollToolStripMenuItem.Size = new System.Drawing.Size(55, 22);
             this.payrollToolStripMenuItem.Text = "Payroll";
+            // 
+            // payrollApplicationToolStripMenuItem
+            // 
+            this.payrollApplicationToolStripMenuItem.Name = "payrollApplicationToolStripMenuItem";
+            this.payrollApplicationToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.payrollApplicationToolStripMenuItem.Text = "Payroll Application";
             // 
             // employeeInformationToolStripMenuItem
             // 
             this.employeeInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.employeeRegistrationPageToolStripMenuItem});
             this.employeeInformationToolStripMenuItem.Name = "employeeInformationToolStripMenuItem";
-            this.employeeInformationToolStripMenuItem.Size = new System.Drawing.Size(205, 29);
+            this.employeeInformationToolStripMenuItem.Size = new System.Drawing.Size(137, 22);
             this.employeeInformationToolStripMenuItem.Text = "Employee Information";
+            // 
+            // employeeRegistrationPageToolStripMenuItem
+            // 
+            this.employeeRegistrationPageToolStripMenuItem.Name = "employeeRegistrationPageToolStripMenuItem";
+            this.employeeRegistrationPageToolStripMenuItem.Size = new System.Drawing.Size(221, 22);
+            this.employeeRegistrationPageToolStripMenuItem.Text = "Employee Registration Page";
             // 
             // reportsToolStripMenuItem
             // 
@@ -140,8 +196,38 @@
             this.payrolReportsToolStripMenuItem,
             this.userReportsToolStripMenuItem});
             this.reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
-            this.reportsToolStripMenuItem.Size = new System.Drawing.Size(89, 29);
+            this.reportsToolStripMenuItem.Size = new System.Drawing.Size(59, 22);
             this.reportsToolStripMenuItem.Text = "Reports";
+            // 
+            // salesReportToolStripMenuItem
+            // 
+            this.salesReportToolStripMenuItem.Name = "salesReportToolStripMenuItem";
+            this.salesReportToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.salesReportToolStripMenuItem.Text = "Sales Reports";
+            // 
+            // productReportsToolStripMenuItem
+            // 
+            this.productReportsToolStripMenuItem.Name = "productReportsToolStripMenuItem";
+            this.productReportsToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.productReportsToolStripMenuItem.Text = "Product Reports";
+            // 
+            // employeesReportsToolStripMenuItem
+            // 
+            this.employeesReportsToolStripMenuItem.Name = "employeesReportsToolStripMenuItem";
+            this.employeesReportsToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.employeesReportsToolStripMenuItem.Text = "Employees Reports";
+            // 
+            // payrolReportsToolStripMenuItem
+            // 
+            this.payrolReportsToolStripMenuItem.Name = "payrolReportsToolStripMenuItem";
+            this.payrolReportsToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.payrolReportsToolStripMenuItem.Text = "Payrol Reports";
+            // 
+            // userReportsToolStripMenuItem
+            // 
+            this.userReportsToolStripMenuItem.Name = "userReportsToolStripMenuItem";
+            this.userReportsToolStripMenuItem.Size = new System.Drawing.Size(174, 22);
+            this.userReportsToolStripMenuItem.Text = "User Reports";
             // 
             // windowToolStripMenuItem
             // 
@@ -150,8 +236,26 @@
             this.tileHorizontalToolStripMenuItem,
             this.cascadeToolStripMenuItem});
             this.windowToolStripMenuItem.Name = "windowToolStripMenuItem";
-            this.windowToolStripMenuItem.Size = new System.Drawing.Size(94, 29);
+            this.windowToolStripMenuItem.Size = new System.Drawing.Size(63, 22);
             this.windowToolStripMenuItem.Text = "Window";
+            // 
+            // tileVerticalToolStripMenuItem
+            // 
+            this.tileVerticalToolStripMenuItem.Name = "tileVerticalToolStripMenuItem";
+            this.tileVerticalToolStripMenuItem.Size = new System.Drawing.Size(151, 22);
+            this.tileVerticalToolStripMenuItem.Text = "Tile Vertical";
+            // 
+            // tileHorizontalToolStripMenuItem
+            // 
+            this.tileHorizontalToolStripMenuItem.Name = "tileHorizontalToolStripMenuItem";
+            this.tileHorizontalToolStripMenuItem.Size = new System.Drawing.Size(151, 22);
+            this.tileHorizontalToolStripMenuItem.Text = "Tile Horizontal";
+            // 
+            // cascadeToolStripMenuItem
+            // 
+            this.cascadeToolStripMenuItem.Name = "cascadeToolStripMenuItem";
+            this.cascadeToolStripMenuItem.Size = new System.Drawing.Size(151, 22);
+            this.cascadeToolStripMenuItem.Text = "Cascade";
             // 
             // toolStrip1
             // 
@@ -161,118 +265,16 @@
             this.toolStripButton1,
             this.toolStripButton2,
             this.toolStripLabel1});
-            this.toolStrip1.Location = new System.Drawing.Point(0, 33);
+            this.toolStrip1.Location = new System.Drawing.Point(0, 24);
             this.toolStrip1.Name = "toolStrip1";
-            this.toolStrip1.Size = new System.Drawing.Size(1002, 33);
+            this.toolStrip1.Size = new System.Drawing.Size(798, 31);
             this.toolStrip1.TabIndex = 2;
             this.toolStrip1.Text = "toolStrip1";
-            // 
-            // jeePOSIncToolStripMenuItem
-            // 
-            this.jeePOSIncToolStripMenuItem.Name = "jeePOSIncToolStripMenuItem";
-            this.jeePOSIncToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.jeePOSIncToolStripMenuItem.Text = "4Jee POS Inc.";
-            // 
-            // jeePOSOrderingToolStripMenuItem
-            // 
-            this.jeePOSOrderingToolStripMenuItem.Name = "jeePOSOrderingToolStripMenuItem";
-            this.jeePOSOrderingToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.jeePOSOrderingToolStripMenuItem.Text = "4Jee POS Ordering";
-            // 
-            // simplePOSToolStripMenuItem
-            // 
-            this.simplePOSToolStripMenuItem.Name = "simplePOSToolStripMenuItem";
-            this.simplePOSToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.simplePOSToolStripMenuItem.Text = "Simple POS";
-            // 
-            // logoutToolStripMenuItem
-            // 
-            this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
-            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.logoutToolStripMenuItem.Text = "Logout";
-            // 
-            // jeePOSIncToolStripMenuItem1
-            // 
-            this.jeePOSIncToolStripMenuItem1.Name = "jeePOSIncToolStripMenuItem1";
-            this.jeePOSIncToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.jeePOSIncToolStripMenuItem1.Text = "4Jee POS Inc.";
-            // 
-            // jeePOSOrderingToolStripMenuItem1
-            // 
-            this.jeePOSOrderingToolStripMenuItem1.Name = "jeePOSOrderingToolStripMenuItem1";
-            this.jeePOSOrderingToolStripMenuItem1.Size = new System.Drawing.Size(270, 34);
-            this.jeePOSOrderingToolStripMenuItem1.Text = "4Jee POS Ordering";
-            // 
-            // userAccountPageToolStripMenuItem
-            // 
-            this.userAccountPageToolStripMenuItem.Name = "userAccountPageToolStripMenuItem";
-            this.userAccountPageToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.userAccountPageToolStripMenuItem.Text = "User Account Page";
-            // 
-            // payrollApplicationToolStripMenuItem
-            // 
-            this.payrollApplicationToolStripMenuItem.Name = "payrollApplicationToolStripMenuItem";
-            this.payrollApplicationToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.payrollApplicationToolStripMenuItem.Text = "Payroll Application";
-            // 
-            // employeeRegistrationPageToolStripMenuItem
-            // 
-            this.employeeRegistrationPageToolStripMenuItem.Name = "employeeRegistrationPageToolStripMenuItem";
-            this.employeeRegistrationPageToolStripMenuItem.Size = new System.Drawing.Size(334, 34);
-            this.employeeRegistrationPageToolStripMenuItem.Text = "Employee Registration Page";
-            // 
-            // salesReportToolStripMenuItem
-            // 
-            this.salesReportToolStripMenuItem.Name = "salesReportToolStripMenuItem";
-            this.salesReportToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.salesReportToolStripMenuItem.Text = "Sales Reports";
-            // 
-            // productReportsToolStripMenuItem
-            // 
-            this.productReportsToolStripMenuItem.Name = "productReportsToolStripMenuItem";
-            this.productReportsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.productReportsToolStripMenuItem.Text = "Product Reports";
-            // 
-            // employeesReportsToolStripMenuItem
-            // 
-            this.employeesReportsToolStripMenuItem.Name = "employeesReportsToolStripMenuItem";
-            this.employeesReportsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.employeesReportsToolStripMenuItem.Text = "Employees Reports";
-            // 
-            // payrolReportsToolStripMenuItem
-            // 
-            this.payrolReportsToolStripMenuItem.Name = "payrolReportsToolStripMenuItem";
-            this.payrolReportsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.payrolReportsToolStripMenuItem.Text = "Payrol Reports";
-            // 
-            // userReportsToolStripMenuItem
-            // 
-            this.userReportsToolStripMenuItem.Name = "userReportsToolStripMenuItem";
-            this.userReportsToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.userReportsToolStripMenuItem.Text = "User Reports";
-            // 
-            // tileVerticalToolStripMenuItem
-            // 
-            this.tileVerticalToolStripMenuItem.Name = "tileVerticalToolStripMenuItem";
-            this.tileVerticalToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.tileVerticalToolStripMenuItem.Text = "Tile Vertical";
-            // 
-            // tileHorizontalToolStripMenuItem
-            // 
-            this.tileHorizontalToolStripMenuItem.Name = "tileHorizontalToolStripMenuItem";
-            this.tileHorizontalToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.tileHorizontalToolStripMenuItem.Text = "Tile Horizontal";
-            // 
-            // cascadeToolStripMenuItem
-            // 
-            this.cascadeToolStripMenuItem.Name = "cascadeToolStripMenuItem";
-            this.cascadeToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
-            this.cascadeToolStripMenuItem.Text = "Cascade";
             // 
             // toolStripComboBox1
             // 
             this.toolStripComboBox1.Name = "toolStripComboBox1";
-            this.toolStripComboBox1.Size = new System.Drawing.Size(121, 33);
+            this.toolStripComboBox1.Size = new System.Drawing.Size(82, 31);
             // 
             // toolStripButton1
             // 
@@ -280,7 +282,7 @@
             this.toolStripButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton1.Image")));
             this.toolStripButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButton1.Name = "toolStripButton1";
-            this.toolStripButton1.Size = new System.Drawing.Size(34, 28);
+            this.toolStripButton1.Size = new System.Drawing.Size(28, 28);
             this.toolStripButton1.Text = "toolStripButton1";
             // 
             // toolStripButton2
@@ -289,14 +291,14 @@
             this.toolStripButton2.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton2.Image")));
             this.toolStripButton2.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButton2.Name = "toolStripButton2";
-            this.toolStripButton2.Size = new System.Drawing.Size(34, 28);
+            this.toolStripButton2.Size = new System.Drawing.Size(28, 28);
             this.toolStripButton2.Text = "toolStripButton2";
             // 
             // toolStripLabel1
             // 
             this.toolStripLabel1.Font = new System.Drawing.Font("Segoe UI", 6F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.toolStripLabel1.Name = "toolStripLabel1";
-            this.toolStripLabel1.Size = new System.Drawing.Size(29, 28);
+            this.toolStripLabel1.Size = new System.Drawing.Size(19, 28);
             this.toolStripLabel1.Text = "POS";
             // 
             // contextMenuStrip1
@@ -307,36 +309,37 @@
             this.test2ToolStripMenuItem,
             this.test3ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(130, 100);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(105, 70);
             // 
             // test1ToolStripMenuItem
             // 
             this.test1ToolStripMenuItem.Name = "test1ToolStripMenuItem";
-            this.test1ToolStripMenuItem.Size = new System.Drawing.Size(129, 32);
+            this.test1ToolStripMenuItem.Size = new System.Drawing.Size(104, 22);
             this.test1ToolStripMenuItem.Text = "Test 1";
             // 
             // test2ToolStripMenuItem
             // 
             this.test2ToolStripMenuItem.Name = "test2ToolStripMenuItem";
-            this.test2ToolStripMenuItem.Size = new System.Drawing.Size(129, 32);
+            this.test2ToolStripMenuItem.Size = new System.Drawing.Size(104, 22);
             this.test2ToolStripMenuItem.Text = "Test 2";
             // 
             // test3ToolStripMenuItem
             // 
             this.test3ToolStripMenuItem.Name = "test3ToolStripMenuItem";
-            this.test3ToolStripMenuItem.Size = new System.Drawing.Size(129, 32);
+            this.test3ToolStripMenuItem.Size = new System.Drawing.Size(104, 22);
             this.test3ToolStripMenuItem.Text = "Test 3";
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1002, 450);
+            this.ClientSize = new System.Drawing.Size(798, 454);
             this.ContextMenuStrip = this.contextMenuStrip1;
             this.Controls.Add(this.toolStrip1);
             this.Controls.Add(this.menuStrip1);
             this.IsMdiContainer = true;
             this.MainMenuStrip = this.menuStrip1;
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "MainForm";
             this.Text = "MainForm";
             this.menuStrip1.ResumeLayout(false);
